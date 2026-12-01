@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-01 | 1201 | [Ugly Number III](2026-12-01-ugly-number-iii.md) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle |
 | 2026-11-30 | 1357 | [Apply Discount Every n Orders](2026-11-30-apply-discount-every-n-orders.md) | Medium | Array, Hash Table, Design |
 | 2026-11-29 | 2076 | [Process Restricted Friend Requests](2026-11-29-process-restricted-friend-requests.md) | Hard | Union-Find, Graph Theory |
 | 2026-11-28 | 3947 | [Maximum Number of Items From Sale II](2026-11-28-maximum-number-of-items-from-sale-ii.md) | Medium | Array, Greedy, Sorting, Heap (Priority Queue) |
