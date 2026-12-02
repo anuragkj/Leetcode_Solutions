@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-02 | 1202 | [Smallest String With Swaps](2026-12-02-smallest-string-with-swaps.md) | Medium | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting |
 | 2026-12-01 | 1201 | [Ugly Number III](2026-12-01-ugly-number-iii.md) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle |
 | 2026-11-30 | 1357 | [Apply Discount Every n Orders](2026-11-30-apply-discount-every-n-orders.md) | Medium | Array, Hash Table, Design |
 | 2026-11-29 | 2076 | [Process Restricted Friend Requests](2026-11-29-process-restricted-friend-requests.md) | Hard | Union-Find, Graph Theory |
