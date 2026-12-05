@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-05 | 3561 | [Resulting String After Adjacent Removals](2026-12-05-resulting-string-after-adjacent-removals.md) | Medium | String, Stack, Simulation |
 | 2026-12-04 | 3884 | [First Matching Character From Both Ends](2026-12-04-first-matching-character-from-both-ends.md) | Easy | Two Pointers, String |
 | 2026-12-02 | 1202 | [Smallest String With Swaps](2026-12-02-smallest-string-with-swaps.md) | Medium | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting |
 | 2026-12-01 | 1201 | [Ugly Number III](2026-12-01-ugly-number-iii.md) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle |
