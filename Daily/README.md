@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-06 | 2097 | [Valid Arrangement of Pairs](2026-12-06-valid-arrangement-of-pairs.md) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph |
 | 2026-12-05 | 3561 | [Resulting String After Adjacent Removals](2026-12-05-resulting-string-after-adjacent-removals.md) | Medium | String, Stack, Simulation |
 | 2026-12-04 | 3884 | [First Matching Character From Both Ends](2026-12-04-first-matching-character-from-both-ends.md) | Easy | Two Pointers, String |
 | 2026-12-02 | 1202 | [Smallest String With Swaps](2026-12-02-smallest-string-with-swaps.md) | Medium | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting |
