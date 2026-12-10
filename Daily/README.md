@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-10 | 2295 | [Replace Elements in an Array](2026-12-10-replace-elements-in-an-array.md) | Medium | Array, Hash Table, Simulation |
 | 2026-12-09 | 2301 | [Match Substring After Replacement](2026-12-09-match-substring-after-replacement.md) | Hard | Array, Hash Table, String, String Matching |
 | 2026-12-08 | 2256 | [Minimum Average Difference](2026-12-08-minimum-average-difference.md) | Medium | Array, Prefix Sum |
 | 2026-12-07 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](2026-12-07-minimum-number-of-food-buckets-to-feed-the-hamsters.md) | Medium | String, Dynamic Programming, Greedy |
