@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-17 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](2026-12-17-longest-arithmetic-sequence-after-changing-at-most-one-element.md) | Medium | Array, Enumeration |
 | 2026-12-16 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](2026-12-16-longest-non-decreasing-subarray-after-replacing-at-most-one-element.md) | Medium | Array, Dynamic Programming |
 | 2026-12-14 | 2088 | [Count Fertile Pyramids in a Land](2026-12-14-count-fertile-pyramids-in-a-land.md) | Hard | Array, Dynamic Programming, Matrix |
 | 2026-12-13 | 1844 | [Replace All Digits with Characters](2026-12-13-replace-all-digits-with-characters.md) | Easy | String |
