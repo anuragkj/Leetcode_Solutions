@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-21 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings.md) | Hard | String, Dynamic Programming |
 | 2026-12-20 | 2104 | [Sum of Subarray Ranges](2026-12-20-sum-of-subarray-ranges.md) | Medium | Array, Stack, Monotonic Stack |
 | 2026-12-19 | 1961 | [Check If String Is a Prefix of Array](2026-12-19-check-if-string-is-a-prefix-of-array.md) | Easy | Array, Two Pointers, String |
 | 2026-12-18 | 3500 | [Minimum Cost to Divide Array Into Subarrays](2026-12-18-minimum-cost-to-divide-array-into-subarrays.md) | Hard | Array, Dynamic Programming, Prefix Sum, Li Chao Tree |
