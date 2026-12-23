@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-23 | 2262 | [Total Appeal of A String](2026-12-23-total-appeal-of-a-string.md) | Hard | Hash Table, String, Dynamic Programming |
 | 2026-12-22 | 3545 | [Minimum Deletions for At Most K Distinct Characters](2026-12-22-minimum-deletions-for-at-most-k-distinct-characters.md) | Easy | Hash Table, String, Greedy, Sorting, Counting |
 | 2026-12-21 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](2026-12-21-check-if-an-original-string-exists-given-two-encoded-strings.md) | Hard | String, Dynamic Programming |
 | 2026-12-20 | 2104 | [Sum of Subarray Ranges](2026-12-20-sum-of-subarray-ranges.md) | Medium | Array, Stack, Monotonic Stack |
