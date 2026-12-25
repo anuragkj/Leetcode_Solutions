@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-25 | 672 | [Bulb Switcher II](2026-12-25-bulb-switcher-ii.md) | Medium | Math, Bit Manipulation, Depth-First Search, Breadth-First Search |
 | 2026-12-24 | 319 | [Bulb Switcher](2026-12-24-bulb-switcher.md) | Medium | Math, Brainteaser |
 | 2026-12-23 | 2262 | [Total Appeal of A String](2026-12-23-total-appeal-of-a-string.md) | Hard | Hash Table, String, Dynamic Programming |
 | 2026-12-22 | 3545 | [Minimum Deletions for At Most K Distinct Characters](2026-12-22-minimum-deletions-for-at-most-k-distinct-characters.md) | Easy | Hash Table, String, Greedy, Sorting, Counting |
