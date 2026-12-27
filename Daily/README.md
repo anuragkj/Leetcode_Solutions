@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2026-12-27 | 3894 | [Traffic Signal Color](2026-12-27-traffic-signal-color.md) | Easy | Math, String, Simulation |
 | 2026-12-26 | 3842 | [Toggle Light Bulbs](2026-12-26-toggle-light-bulbs.md) | Easy | Array, Hash Table, Sorting, Simulation |
 | 2026-12-25 | 672 | [Bulb Switcher II](2026-12-25-bulb-switcher-ii.md) | Medium | Math, Bit Manipulation, Depth-First Search, Breadth-First Search |
 | 2026-12-24 | 319 | [Bulb Switcher](2026-12-24-bulb-switcher.md) | Medium | Math, Brainteaser |
