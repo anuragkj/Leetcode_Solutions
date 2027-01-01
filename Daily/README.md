@@ -4,6 +4,7 @@ Auto-generated, paste-ready solutions + deep explanations for the LeetCode **Que
 
 | Date | # | Problem | Difficulty | Topics |
 |------|---|---------|------------|--------|
+| 2027-01-01 | 278 | [First Bad Version](2027-01-01-first-bad-version.md) | Easy | Binary Search, Interactive |
 | 2026-12-31 | 1791 | [Find Center of Star Graph](2026-12-31-find-center-of-star-graph.md) | Easy | Graph Theory |
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](2026-12-30-kth-distinct-string-in-an-array.md) | Easy | Array, Hash Table, String, Counting |
 | 2026-12-29 | 3530 | [Maximum Profit from Valid Topological Order in DAG](2026-12-29-maximum-profit-from-valid-topological-order-in-dag.md) | Hard | Array, Dynamic Programming, Bit Manipulation, Graph Theory, Topological Sort, Bitmask |
